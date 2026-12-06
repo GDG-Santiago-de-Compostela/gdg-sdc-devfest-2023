@@ -39,6 +39,7 @@
     "next": "13.4.9",
     "next-sitemap": "4.2.3",
     "nextjs-google-analytics": "^2.3.3",
+    "node-forge": "^1.4.4",
     "nprogress": "0.2.0",
     "puppeteer-core": "21.3.7",
     "react": "^18.2.0",
